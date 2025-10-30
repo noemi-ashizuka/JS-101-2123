@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Playground - JavaScript 101</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text style=%22fill:rgb(255,255,255)%22 y=%22.9em%22 font-size=%2290%22>⚽️</text></svg>"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="banner" style="background-image: url(images/field.jpg)">
+      <div class="overlay">
+        <img id="logo" src="images/nest.png" alt="" />
+        <h1>Le Wagon Champions League ⚽️</h1>
+      </div>
+    </div>
+
+    <div class="group text-italic">
+      <h2 id="group-name">Group #2123</h2>
+      <!-- beforbegin -->
+      <ul>
+        <!-- this is the 'begin' tag -->
+        <!-- afterbegin -->
+        <li>Real de <em>Saitama</em> 👑</li>
+        <li>Chiba <em>tigers</em> 🐯</li>
+        <li>SC <em>Tokyo</em> 🗼</li>
+        <li>Yokohama <em>FC</em> ⚽️</li>
+        <!-- beforeend -->
+      </ul>
+      <!-- this is the 'end' tag -->
+      <!-- afterend -->
+    </div>
+
+    <div class="cards">
+
+      <div class="card" id="yoko">
+        <!-- afterbegin -->
+        <h3>Yokohama <em>FC</em> ⚽️</h3>
+        <!-- <p class="red" id="red">Hello there</p> -->
+        <ul>
+          <li>
+            <img id="colton" src="https://avatars.githubusercontent.com/u/235456927?v=4" alt="">
+            <p>Colton Sikes</p>
+          </li>
+
+          <li>
+            <img id="jonathan" src="https://avatars.githubusercontent.com/u/235238023?v=4" alt="">
+            <p>Jonathan Rogenes</p>
+          </li>
+
+          <li>
+            <img id="tyrhen" src="https://d26jy9fbi4q9wx.cloudfront.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOGFQQkE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--a35f367daa43592e3e7953a43fedd49f730b06e0/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2RTNKbGMybDZaVjkwYjE5bWFXeHNXd2hwQWNocEFjaDdCam9KWTNKdmNEb09ZWFIwWlc1MGFXOXUiLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--b67d9ded4d28d0969fbb98b4c21b79257705a99a/IMG_7820.jpg" alt="">
+            <p>Tyrhen Cameron</p>
+          </li>
+          
+          <li>
+            <img id="arreeya" src="https://d26jy9fbi4q9wx.cloudfront.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOFNQQkE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--f97e18b54a0f8ee70278ff9fe567e1a213d02f6f/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2RTNKbGMybDZaVjkwYjE5bWFXeHNXd2hwQWNocEFjaDdCam9KWTNKdmNEb09ZWFIwWlc1MGFXOXUiLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--df4f7d63fe19fb30952f52eed6dffc392a97578c/Screenshot%202568-10-07%20at%2021.58.01.png" alt="">
+            <p class="red">Arreeya Suwanmosi</p>
+          </li>
+        </ul>
+        <!-- beforeend -->
+      </div>
+    
+      <div class="card">
+        <h3>Real de <em>Saitama</em> 👑</h3>
+        <ul>
+          <li>
+            <img id="jonathan-da-costa" src="https://avatars.githubusercontent.com/u/235323131?v=4" alt="">
+            <p>Jonathan da Costa</p>
+          </li>
+
+          <li>
+            <img id="matt" src="https://avatars.githubusercontent.com/u/218059303?v=4" alt="">
+            <p>Matt McLuckie</p>
+          </li>
+          
+          <li>
+            <img id="haris" src="https://avatars.githubusercontent.com/u/236218802?v=4" alt="">
+            <p>Haris Mir</p>
+          </li>
+          
+          <li>
+            <img id="sam" src="https://avatars.githubusercontent.com/u/161944461?v=4" alt="">
+            <p>Sam Bulman</p>
+          </li>
+        </ul>
+      </div>
+    
+      <div class="card">
+        <h3>Chiba <em>tigers</em> 🐯</h3>
+        <ul>
+          <li>
+            <img id="fan" src="https://d26jy9fbi4q9wx.cloudfront.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMUNkQkE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--c07ebd4996adb9931374b666154fba7c0fa4d47c/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lKYW5CbFp3WTZCa1ZVT2hOeVpYTnBlbVZmZEc5ZlptbHNiRnNJYVFISWFRSElld1k2Q1dOeWIzQTZEbUYwZEdWdWRHbHZiZz09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--23cdbdf9871e44adeb4d843a03b0793a5f08394b/IMG_6626.jpeg" alt="">
+            <p>Fan Xu</p>
+          </li>
+          
+          <li>
+            <img id="oliver" src="https://d26jy9fbi4q9wx.cloudfront.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOCtPQkE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--fed7e1a3806a287b4f1a3fd51d04ce7b2c71f923/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2RTNKbGMybDZaVjkwYjE5bWFXeHNXd2hwQWNocEFjaDdCam9KWTNKdmNEb09ZWFIwWlc1MGFXOXUiLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--b67d9ded4d28d0969fbb98b4c21b79257705a99a/20251007_062651.jpg" alt="">
+            <p>Oliver Will</p>
+          </li>
+          
+          <li>
+            <img id="lorenzo" src="https://d26jy9fbi4q9wx.cloudfront.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOUtPQkE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--3dbdd2d1ab22d4c234d0fff37780c557fe9514f9/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2RTNKbGMybDZaVjkwYjE5bWFXeHNXd2hwQWNocEFjaDdCam9KWTNKdmNEb09ZWFIwWlc1MGFXOXUiLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--b67d9ded4d28d0969fbb98b4c21b79257705a99a/IMG20240207142638.jpg" alt="">
+            <p>Lorenzo Panneman</p>
+          </li>
+          
+          <li>
+            <img id="steve" src="https://avatars.githubusercontent.com/u/212231809?v=4" alt="">
+            <p>Steve Davis</p>
+          </li>
+        </ul>
+      </div>
+    
+      <div class="card">
+        <h3>SC <em>Tokyo</em> 🗼</h3>
+        <ul>
+          <li>
+            <img id="kyle" src="https://avatars.githubusercontent.com/u/75044935?v=4" alt="">
+            <p>Kyle Hansen</p>
+          </li>
+
+          <li>
+            <img id="alesya" src="https://avatars.githubusercontent.com/u/78932239?v=4" alt="">
+            <p>Alesya Sewell</p>
+          </li>
+          
+          <li>
+            <img id="haley" src="https://avatars.githubusercontent.com/u/174441501?v=4" alt="">
+            <p>Haley Banfield</p>
+          </li>
+          
+          <li>
+            <img id="felipe" src="https://d26jy9fbi4q9wx.cloudfront.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBd2FoQkE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--8de710e058f2481a7128ca50eca32be18c53101a/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2RTNKbGMybDZaVjkwYjE5bWFXeHNXd2hwQWNocEFjaDdCam9KWTNKdmNEb09ZWFIwWlc1MGFXOXUiLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--b67d9ded4d28d0969fbb98b4c21b79257705a99a/20241109_102332%202.jpg" alt="">
+            <p>Felipe da Silva</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+
+    <div class="group">
+      <h2>For autographs, mail us:</h2>
+      <div>
+        <input name="email" id="email" value="doug@lewagon.org" />
+        <input type="submit" value="Mail Doug" />
+      </div>
+    </div>
+
+    <script src="javascript/application.js"></script>
+  </body>
+</html>
